@@ -1,0 +1,1 @@
+import{u as r}from"./CC4g30rl.js";import{c as s,a,t as o,g as n,F as l,o as u}from"./BLhi5XW1.js";const _={__name:"about",setup(m){const e=r();return(p,t)=>(u(),s(l,null,[t[0]||(t[0]=a("h1",null," sita-ram ji",-1)),a("h2",null,o(n(e).plants),1)],64))}};export{_ as default};
